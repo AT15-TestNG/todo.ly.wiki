@@ -1,5 +1,3 @@
-# Welcome to the todo.ly wiki!
-
 ## List of Methods
 * ### [User API Methods](http://todo.ly/apiwiki/?user)
   1. [Create User](http://todo.ly/apiwiki/?user/todo-ly-rest-api-method-post-user)
